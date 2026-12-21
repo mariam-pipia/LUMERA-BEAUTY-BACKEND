@@ -1,0 +1,47 @@
+@LumeraBackend_HostAddress = http://localhost:5269
+
+GET {{LumeraBackend_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LumeraBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{LumeraBackend_HostAddress}}/api/customers/register
+Content-Type: application/json
+
+{
+  "fullName": "Test Customer",
+  "email": "test.customer@example.com",
+  "password": "Beauty2026",
+  "confirmPassword": "Beauty2026"
+}
+
+###
+
+POST {{LumeraBackend_HostAddress}}/api/customers/login
+Content-Type: application/json
+
+{
+  "email": "test.customer@example.com",
+  "password": "Beauty2026"
+}
+
+###
+
+GET {{LumeraBackend_HostAddress}}/api/customers/me
+Accept: application/json
+
+###
+
+GET {{LumeraBackend_HostAddress}}/api/orders/mine
+Accept: application/json
+
+###
+
+POST {{LumeraBackend_HostAddress}}/api/customers/logout
+
+###

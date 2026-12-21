@@ -1,0 +1,1178 @@
+[
+  {
+    "Id": 1,
+    "Name": "Hydrating Face Cream",
+    "Price": 45,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist.jpg"
+  },
+  {
+    "Id": 2,
+    "Name": "Daily Moisturizer",
+    "Price": 39,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist1.jpg"
+  },
+  {
+    "Id": 3,
+    "Name": "Nourishing Cream",
+    "Price": 55,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist2.jpg"
+  },
+  {
+    "Id": 4,
+    "Name": "Soft Skin Cream",
+    "Price": 42,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist3.jpg"
+  },
+  {
+    "Id": 5,
+    "Name": "Intensive Moisture Cream",
+    "Price": 60,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist4.jpg"
+  },
+  {
+    "Id": 6,
+    "Name": "Glow Moisturizer",
+    "Price": 48,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist5.jpg"
+  },
+  {
+    "Id": 7,
+    "Name": "Hydra Beauty Cream",
+    "Price": 52,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist6.jpg"
+  },
+  {
+    "Id": 8,
+    "Name": "Ultra Soft Cream",
+    "Price": 44,
+    "Category": "MOISTURIZERS",
+    "Image": "img/moist7.jpg"
+  },
+  {
+    "Id": 9,
+    "Name": "Daily Sunscreen SPF 50",
+    "Price": 35,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun.jpg"
+  },
+  {
+    "Id": 10,
+    "Name": "Invisible Sun Cream",
+    "Price": 42,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun1.jpg"
+  },
+  {
+    "Id": 11,
+    "Name": "Sun Protection Fluid",
+    "Price": 48,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun2.jpg"
+  },
+  {
+    "Id": 12,
+    "Name": "Glow Sunscreen",
+    "Price": 39,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun3.jpg"
+  },
+  {
+    "Id": 13,
+    "Name": "Lightweight SPF 50",
+    "Price": 45,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun4.jpg"
+  },
+  {
+    "Id": 14,
+    "Name": "Daily UV Defense",
+    "Price": 50,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun5.jpg"
+  },
+  {
+    "Id": 15,
+    "Name": "Hydrating Sun Cream",
+    "Price": 38,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun6.jpg"
+  },
+  {
+    "Id": 16,
+    "Name": "Invisible SPF Protection",
+    "Price": 55,
+    "Category": "SUN PROTECTION",
+    "Image": "img/sun7.jpg"
+  },
+  {
+    "Id": 17,
+    "Name": "Refreshing Face Toner",
+    "Price": 30,
+    "Category": "TONERS",
+    "Image": "img/tone.jpg"
+  },
+  {
+    "Id": 18,
+    "Name": "Hydrating Toner",
+    "Price": 35,
+    "Category": "TONERS",
+    "Image": "img/tone1.jpg"
+  },
+  {
+    "Id": 19,
+    "Name": "Rose Water Toner",
+    "Price": 28,
+    "Category": "TONERS",
+    "Image": "img/tone2.jpg"
+  },
+  {
+    "Id": 20,
+    "Name": "Balancing Toner",
+    "Price": 40,
+    "Category": "TONERS",
+    "Image": "img/tone3.jpg"
+  },
+  {
+    "Id": 21,
+    "Name": "Gentle Skin Toner",
+    "Price": 32,
+    "Category": "TONERS",
+    "Image": "img/tone4.jpg"
+  },
+  {
+    "Id": 22,
+    "Name": "Glow Essence Toner",
+    "Price": 45,
+    "Category": "TONERS",
+    "Image": "img/tone5.jpg"
+  },
+  {
+    "Id": 23,
+    "Name": "Daily Face Toner",
+    "Price": 36,
+    "Category": "TONERS",
+    "Image": "img/tone6.jpg"
+  },
+  {
+    "Id": 24,
+    "Name": "Pure Balance Toner",
+    "Price": 42,
+    "Category": "TONERS",
+    "Image": "img/tone7.jpg"
+  },
+  {
+    "Id": 25,
+    "Name": "Vitamin C Serum",
+    "Price": 55,
+    "Category": "SERUMS",
+    "Image": "img/serum1.jpg"
+  },
+  {
+    "Id": 26,
+    "Name": "Hyaluronic Acid Serum",
+    "Price": 60,
+    "Category": "SERUMS",
+    "Image": "img/serum2.jpg"
+  },
+  {
+    "Id": 27,
+    "Name": "Glow Boost Serum",
+    "Price": 48,
+    "Category": "SERUMS",
+    "Image": "img/serum3.jpg"
+  },
+  {
+    "Id": 28,
+    "Name": "Niacinamide Serum",
+    "Price": 52,
+    "Category": "SERUMS",
+    "Image": "img/serum4.jpg"
+  },
+  {
+    "Id": 29,
+    "Name": "Hydrating Face Serum",
+    "Price": 45,
+    "Category": "SERUMS",
+    "Image": "img/serum5.jpg"
+  },
+  {
+    "Id": 30,
+    "Name": "Radiance Serum",
+    "Price": 65,
+    "Category": "SERUMS",
+    "Image": "img/serum6.jpg"
+  },
+  {
+    "Id": 31,
+    "Name": "Skin Repair Serum",
+    "Price": 58,
+    "Category": "SERUMS",
+    "Image": "img/serum7.jpg"
+  },
+  {
+    "Id": 32,
+    "Name": "Perfect Glow Serum",
+    "Price": 50,
+    "Category": "SERUMS",
+    "Image": "img/serum8.jpg"
+  },
+  {
+    "Id": 33,
+    "Name": "Pore Minimizing Primer",
+    "Price": 45,
+    "Category": "PRIMERS",
+    "Image": "img/primer8.jpg"
+  },
+  {
+    "Id": 34,
+    "Name": "Hydrating Face Primer",
+    "Price": 50,
+    "Category": "PRIMERS",
+    "Image": "img/primer1.jpg"
+  },
+  {
+    "Id": 35,
+    "Name": "Glow Makeup Primer",
+    "Price": 42,
+    "Category": "PRIMERS",
+    "Image": "img/primer2.jpg"
+  },
+  {
+    "Id": 36,
+    "Name": "Matte Finish Primer",
+    "Price": 48,
+    "Category": "PRIMERS",
+    "Image": "img/primer3.jpg"
+  },
+  {
+    "Id": 37,
+    "Name": "Blur Effect Primer",
+    "Price": 55,
+    "Category": "PRIMERS",
+    "Image": "img/primer4.jpg"
+  },
+  {
+    "Id": 38,
+    "Name": "Silky Smooth Primer",
+    "Price": 39,
+    "Category": "PRIMERS",
+    "Image": "img/primer5.jpg"
+  },
+  {
+    "Id": 39,
+    "Name": "Radiance Face Primer",
+    "Price": 52,
+    "Category": "PRIMERS",
+    "Image": "img/primer6.jpg"
+  },
+  {
+    "Id": 40,
+    "Name": "Long Lasting Primer",
+    "Price": 46,
+    "Category": "PRIMERS",
+    "Image": "img/primer7.jpg"
+  },
+  {
+    "Id": 41,
+    "Name": "Hydrating Sheet Mask",
+    "Price": 18,
+    "Category": "FACE MASKS",
+    "Image": "img/mask.jpg"
+  },
+  {
+    "Id": 42,
+    "Name": "Rose Glow Face Mask",
+    "Price": 22,
+    "Category": "FACE MASKS",
+    "Image": "img/face2.jpg"
+  },
+  {
+    "Id": 43,
+    "Name": "Vitamin C Face Mask",
+    "Price": 25,
+    "Category": "FACE MASKS",
+    "Image": "img/face3.jpg"
+  },
+  {
+    "Id": 44,
+    "Name": "Deep Cleansing Mask",
+    "Price": 30,
+    "Category": "FACE MASKS",
+    "Image": "img/face4.jpg"
+  },
+  {
+    "Id": 45,
+    "Name": "Collagen Face Mask",
+    "Price": 28,
+    "Category": "FACE MASKS",
+    "Image": "img/face5.jpg"
+  },
+  {
+    "Id": 46,
+    "Name": "Purifying Clay Mask",
+    "Price": 32,
+    "Category": "FACE MASKS",
+    "Image": "img/face6.jpg"
+  },
+  {
+    "Id": 47,
+    "Name": "Overnight Sleeping Mask",
+    "Price": 35,
+    "Category": "FACE MASKS",
+    "Image": "img/face7.jpg"
+  },
+  {
+    "Id": 48,
+    "Name": "Brightening Face Mask",
+    "Price": 27,
+    "Category": "FACE MASKS",
+    "Image": "img/face8.jpg"
+  },
+  {
+    "Id": 49,
+    "Name": "Flawless Matte Foundation",
+    "Price": 65,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation.jpg"
+  },
+  {
+    "Id": 50,
+    "Name": "Natural Glow Foundation",
+    "Price": 58,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation1.jpg"
+  },
+  {
+    "Id": 51,
+    "Name": "Hydrating Liquid Foundation",
+    "Price": 72,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation2.jpg"
+  },
+  {
+    "Id": 52,
+    "Name": "Soft Matte Foundation",
+    "Price": 60,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation3.jpg"
+  },
+  {
+    "Id": 53,
+    "Name": "Full Coverage Foundation",
+    "Price": 75,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation4.jpg"
+  },
+  {
+    "Id": 54,
+    "Name": "Radiant Skin Foundation",
+    "Price": 68,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation5.jpg"
+  },
+  {
+    "Id": 55,
+    "Name": "Lightweight Foundation",
+    "Price": 55,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation6.jpg"
+  },
+  {
+    "Id": 56,
+    "Name": "Silky Finish Foundation",
+    "Price": 70,
+    "Category": "FOUNDATIONS",
+    "Image": "img/foundation7.jpg"
+  },
+  {
+    "Id": 57,
+    "Name": "Perfect Cover Concealer",
+    "Price": 35,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer.jpg"
+  },
+  {
+    "Id": 58,
+    "Name": "Brightening Concealer",
+    "Price": 38,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer1.jpg"
+  },
+  {
+    "Id": 59,
+    "Name": "Full Coverage Concealer",
+    "Price": 42,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer2.jpg"
+  },
+  {
+    "Id": 60,
+    "Name": "Hydrating Concealer",
+    "Price": 40,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer3.jpg"
+  },
+  {
+    "Id": 61,
+    "Name": "Soft Matte Concealer",
+    "Price": 36,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer4.jpg"
+  },
+  {
+    "Id": 62,
+    "Name": "Light Touch Concealer",
+    "Price": 32,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer5.jpg"
+  },
+  {
+    "Id": 63,
+    "Name": "Radiance Concealer",
+    "Price": 45,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer6.jpg"
+  },
+  {
+    "Id": 64,
+    "Name": "Natural Finish Concealer",
+    "Price": 39,
+    "Category": "CONCEALERS",
+    "Image": "img/concealer7.jpg"
+  },
+  {
+    "Id": 65,
+    "Name": "Soft Pink Blush",
+    "Price": 30,
+    "Category": "BLUSHES",
+    "Image": "img/blush.jpg"
+  },
+  {
+    "Id": 66,
+    "Name": "Peach Glow Blush",
+    "Price": 34,
+    "Category": "BLUSHES",
+    "Image": "img/blush1.jpg"
+  },
+  {
+    "Id": 67,
+    "Name": "Rose Cheek Blush",
+    "Price": 32,
+    "Category": "BLUSHES",
+    "Image": "img/blush2.jpg"
+  },
+  {
+    "Id": 68,
+    "Name": "Velvet Cream Blush",
+    "Price": 38,
+    "Category": "BLUSHES",
+    "Image": "img/blush3.jpg"
+  },
+  {
+    "Id": 69,
+    "Name": "Natural Flush Blush",
+    "Price": 29,
+    "Category": "BLUSHES",
+    "Image": "img/blush4.jpg"
+  },
+  {
+    "Id": 70,
+    "Name": "Coral Glow Blush",
+    "Price": 35,
+    "Category": "BLUSHES",
+    "Image": "img/blush5.jpg"
+  },
+  {
+    "Id": 71,
+    "Name": "Pink Cloud Blush",
+    "Price": 33,
+    "Category": "BLUSHES",
+    "Image": "img/blush6.jpg"
+  },
+  {
+    "Id": 72,
+    "Name": "Silky Powder Blush",
+    "Price": 37,
+    "Category": "BLUSHES",
+    "Image": "img/blush7.jpg"
+  },
+  {
+    "Id": 73,
+    "Name": "Sun Kissed Bronzer",
+    "Price": 42,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer.jpg"
+  },
+  {
+    "Id": 74,
+    "Name": "Golden Glow Bronzer",
+    "Price": 45,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer1.jpg"
+  },
+  {
+    "Id": 75,
+    "Name": "Matte Finish Bronzer",
+    "Price": 39,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer2.jpg"
+  },
+  {
+    "Id": 76,
+    "Name": "Soft Tan Bronzer",
+    "Price": 40,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer3.jpg"
+  },
+  {
+    "Id": 77,
+    "Name": "Natural Bronze Powder",
+    "Price": 36,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer4.jpg"
+  },
+  {
+    "Id": 78,
+    "Name": "Warm Glow Bronzer",
+    "Price": 48,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer5.jpg"
+  },
+  {
+    "Id": 79,
+    "Name": "Creamy Bronzer Stick",
+    "Price": 44,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer6.jpg"
+  },
+  {
+    "Id": 80,
+    "Name": "Sculpting Bronzer",
+    "Price": 50,
+    "Category": "BRONZERS",
+    "Image": "img/bronzer7.jpg"
+  },
+  {
+    "Id": 81,
+    "Name": "Silky Setting Powder",
+    "Price": 38,
+    "Category": "POWDERS",
+    "Image": "img/powder.jpg"
+  },
+  {
+    "Id": 82,
+    "Name": "Translucent Loose Powder",
+    "Price": 42,
+    "Category": "POWDERS",
+    "Image": "img/powder1.jpg"
+  },
+  {
+    "Id": 83,
+    "Name": "Soft Matte Powder",
+    "Price": 35,
+    "Category": "POWDERS",
+    "Image": "img/powder2.jpg"
+  },
+  {
+    "Id": 84,
+    "Name": "Perfect Finish Powder",
+    "Price": 40,
+    "Category": "POWDERS",
+    "Image": "img/powder3.jpg"
+  },
+  {
+    "Id": 85,
+    "Name": "Lightweight Face Powder",
+    "Price": 32,
+    "Category": "POWDERS",
+    "Image": "img/powder4.jpg"
+  },
+  {
+    "Id": 86,
+    "Name": "Blur Effect Powder",
+    "Price": 45,
+    "Category": "POWDERS",
+    "Image": "img/powder5.jpg"
+  },
+  {
+    "Id": 87,
+    "Name": "Radiant Finish Powder",
+    "Price": 43,
+    "Category": "POWDERS",
+    "Image": "img/powder6.jpg"
+  },
+  {
+    "Id": 88,
+    "Name": "Invisible Setting Powder",
+    "Price": 39,
+    "Category": "POWDERS",
+    "Image": "img/powder7.jpg"
+  },
+  {
+    "Id": 89,
+    "Name": "Champagne Glow Highlighter",
+    "Price": 40,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter.jpg"
+  },
+  {
+    "Id": 90,
+    "Name": "Golden Hour Highlighter",
+    "Price": 45,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter1.jpg"
+  },
+  {
+    "Id": 91,
+    "Name": "Pearl Shine Highlighter",
+    "Price": 38,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter2.jpg"
+  },
+  {
+    "Id": 92,
+    "Name": "Rose Gold Highlighter",
+    "Price": 42,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter3.jpg"
+  },
+  {
+    "Id": 93,
+    "Name": "Liquid Glow Highlighter",
+    "Price": 48,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter4.jpg"
+  },
+  {
+    "Id": 94,
+    "Name": "Soft Beam Highlighter",
+    "Price": 36,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter5.jpg"
+  },
+  {
+    "Id": 95,
+    "Name": "Crystal Glow Highlighter",
+    "Price": 50,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter6.jpg"
+  },
+  {
+    "Id": 96,
+    "Name": "Radiant Touch Highlighter",
+    "Price": 44,
+    "Category": "HIGHLIGHTERS",
+    "Image": "img/highlighter7.jpg"
+  },
+  {
+    "Id": 97,
+    "Name": "Volume Lash Mascara",
+    "Price": 35,
+    "Category": "MASCARAS",
+    "Image": "img/mascara.jpg"
+  },
+  {
+    "Id": 98,
+    "Name": "Extra Length Mascara",
+    "Price": 38,
+    "Category": "MASCARAS",
+    "Image": "img/mascara1.jpg"
+  },
+  {
+    "Id": 99,
+    "Name": "Waterproof Black Mascara",
+    "Price": 42,
+    "Category": "MASCARAS",
+    "Image": "img/mascara2.jpg"
+  },
+  {
+    "Id": 100,
+    "Name": "Lash Lift Mascara",
+    "Price": 40,
+    "Category": "MASCARAS",
+    "Image": "img/mascara3.jpg"
+  },
+  {
+    "Id": 101,
+    "Name": "Dramatic Volume Mascara",
+    "Price": 45,
+    "Category": "MASCARAS",
+    "Image": "img/mascara4.jpg"
+  },
+  {
+    "Id": 102,
+    "Name": "Natural Look Mascara",
+    "Price": 32,
+    "Category": "MASCARAS",
+    "Image": "img/mascara5.jpg"
+  },
+  {
+    "Id": 103,
+    "Name": "Curling Lash Mascara",
+    "Price": 39,
+    "Category": "MASCARAS",
+    "Image": "img/mascara6.jpg"
+  },
+  {
+    "Id": 104,
+    "Name": "Ultimate Black Mascara",
+    "Price": 44,
+    "Category": "MASCARAS",
+    "Image": "img/mascara7.jpg"
+  },
+  {
+    "Id": 105,
+    "Name": "Classic Black Eyeliner",
+    "Price": 25,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner.jpg"
+  },
+  {
+    "Id": 106,
+    "Name": "Precision Liquid Eyeliner",
+    "Price": 28,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner1.jpg"
+  },
+  {
+    "Id": 107,
+    "Name": "Waterproof Gel Eyeliner",
+    "Price": 32,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner2.jpg"
+  },
+  {
+    "Id": 108,
+    "Name": "Fine Line Eyeliner",
+    "Price": 30,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner3.jpg"
+  },
+  {
+    "Id": 109,
+    "Name": "Soft Brown Eyeliner",
+    "Price": 26,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner4.jpg"
+  },
+  {
+    "Id": 110,
+    "Name": "Matte Black Eyeliner",
+    "Price": 34,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner5.jpg"
+  },
+  {
+    "Id": 111,
+    "Name": "Glitter Eyeliner",
+    "Price": 29,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner6.jpg"
+  },
+  {
+    "Id": 112,
+    "Name": "Long Wear Eyeliner",
+    "Price": 36,
+    "Category": "EYELINERS",
+    "Image": "img/eyeliner7.jpg"
+  },
+  {
+    "Id": 113,
+    "Name": "Soft Nude Palette",
+    "Price": 55,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette.jpg"
+  },
+  {
+    "Id": 114,
+    "Name": "Pink Dream Palette",
+    "Price": 60,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette1.jpg"
+  },
+  {
+    "Id": 115,
+    "Name": "Champagne Glow Palette",
+    "Price": 58,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette2.jpg"
+  },
+  {
+    "Id": 116,
+    "Name": "Pastel Heaven Palette",
+    "Price": 62,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette3.jpg"
+  },
+  {
+    "Id": 117,
+    "Name": "Rose Garden Palette",
+    "Price": 65,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette4.jpg"
+  },
+  {
+    "Id": 118,
+    "Name": "Peach Blossom Palette",
+    "Price": 57,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette5.jpg"
+  },
+  {
+    "Id": 119,
+    "Name": "Pearl Shine Palette",
+    "Price": 63,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette6.jpg"
+  },
+  {
+    "Id": 120,
+    "Name": "Soft Glam Palette",
+    "Price": 68,
+    "Category": "LIGHT PALETTES",
+    "Image": "img/light-palette7.jpg"
+  },
+  {
+    "Id": 121,
+    "Name": "Smokey Night Palette",
+    "Price": 65,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette.jpg"
+  },
+  {
+    "Id": 122,
+    "Name": "Midnight Glam Palette",
+    "Price": 70,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette1.jpg"
+  },
+  {
+    "Id": 123,
+    "Name": "Dark Romance Palette",
+    "Price": 68,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette2.jpg"
+  },
+  {
+    "Id": 124,
+    "Name": "Chocolate Brown Palette",
+    "Price": 62,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette3.jpg"
+  },
+  {
+    "Id": 125,
+    "Name": "Burgundy Dreams Palette",
+    "Price": 72,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette4.jpg"
+  },
+  {
+    "Id": 126,
+    "Name": "Mystic Night Palette",
+    "Price": 75,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette5.jpg"
+  },
+  {
+    "Id": 127,
+    "Name": "Deep Velvet Palette",
+    "Price": 67,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette6.jpg"
+  },
+  {
+    "Id": 128,
+    "Name": "Black Diamond Palette",
+    "Price": 78,
+    "Category": "DARK PALETTES",
+    "Image": "img/dark-palette7.jpg"
+  },
+  {
+    "Id": 129,
+    "Name": "Natural Wispy Lashes",
+    "Price": 22,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes.jpg"
+  },
+  {
+    "Id": 130,
+    "Name": "Dramatic Volume Lashes",
+    "Price": 28,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes1.jpg"
+  },
+  {
+    "Id": 131,
+    "Name": "Soft Glam Lashes",
+    "Price": 25,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes2.jpg"
+  },
+  {
+    "Id": 132,
+    "Name": "Cat Eye Lashes",
+    "Price": 30,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes3.jpg"
+  },
+  {
+    "Id": 133,
+    "Name": "Natural Beauty Lashes",
+    "Price": 24,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes4.jpg"
+  },
+  {
+    "Id": 134,
+    "Name": "Fluffy Volume Lashes",
+    "Price": 32,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes5.jpg"
+  },
+  {
+    "Id": 135,
+    "Name": "Wispy Doll Lashes",
+    "Price": 27,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes6.jpg"
+  },
+  {
+    "Id": 136,
+    "Name": "Luxury Silk Lashes",
+    "Price": 35,
+    "Category": "FALSE LASHES",
+    "Image": "img/lashes7.jpg"
+  },
+  {
+    "Id": 137,
+    "Name": "Crystal Shine Lip Gloss",
+    "Price": 28,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss.jpg"
+  },
+  {
+    "Id": 138,
+    "Name": "Pink Glow Lip Gloss",
+    "Price": 30,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss1.jpg"
+  },
+  {
+    "Id": 139,
+    "Name": "Nude Glass Lip Gloss",
+    "Price": 32,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss2.jpg"
+  },
+  {
+    "Id": 140,
+    "Name": "Rose Shimmer Lip Gloss",
+    "Price": 35,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss3.jpg"
+  },
+  {
+    "Id": 141,
+    "Name": "Peach Glow Lip Gloss",
+    "Price": 29,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss4.jpg"
+  },
+  {
+    "Id": 142,
+    "Name": "Diamond Shine Lip Gloss",
+    "Price": 38,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss5.jpg"
+  },
+  {
+    "Id": 143,
+    "Name": "Soft Nude Lip Gloss",
+    "Price": 31,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss6.jpg"
+  },
+  {
+    "Id": 144,
+    "Name": "Luxury Pink Lip Gloss",
+    "Price": 40,
+    "Category": "LIP GLOSSES",
+    "Image": "img/gloss7.jpg"
+  },
+  {
+    "Id": 145,
+    "Name": "Classic Red Lipstick",
+    "Price": 42,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick.jpg"
+  },
+  {
+    "Id": 146,
+    "Name": "Soft Nude Lipstick",
+    "Price": 38,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick1.jpg"
+  },
+  {
+    "Id": 147,
+    "Name": "Rose Pink Lipstick",
+    "Price": 40,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick2.jpg"
+  },
+  {
+    "Id": 148,
+    "Name": "Velvet Matte Lipstick",
+    "Price": 45,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick3.jpg"
+  },
+  {
+    "Id": 149,
+    "Name": "Peach Dream Lipstick",
+    "Price": 39,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick4.jpg"
+  },
+  {
+    "Id": 150,
+    "Name": "Berry Crush Lipstick",
+    "Price": 44,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick5.jpg"
+  },
+  {
+    "Id": 151,
+    "Name": "Chocolate Nude Lipstick",
+    "Price": 43,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick6.jpg"
+  },
+  {
+    "Id": 152,
+    "Name": "Luxury Satin Lipstick",
+    "Price": 48,
+    "Category": "LIPSTICKS",
+    "Image": "img/lipstick7.jpg"
+  },
+  {
+    "Id": 153,
+    "Name": "Classic Nude Lip Liner",
+    "Price": 22,
+    "Category": "LIP LINERS",
+    "Image": "img/liner.jpg"
+  },
+  {
+    "Id": 154,
+    "Name": "Soft Pink Lip Liner",
+    "Price": 24,
+    "Category": "LIP LINERS",
+    "Image": "img/liner1.jpg"
+  },
+  {
+    "Id": 155,
+    "Name": "Deep Brown Lip Liner",
+    "Price": 26,
+    "Category": "LIP LINERS",
+    "Image": "img/liner2.jpg"
+  },
+  {
+    "Id": 156,
+    "Name": "Rosewood Lip Liner",
+    "Price": 25,
+    "Category": "LIP LINERS",
+    "Image": "img/liner3.jpg"
+  },
+  {
+    "Id": 157,
+    "Name": "Caramel Nude Lip Liner",
+    "Price": 27,
+    "Category": "LIP LINERS",
+    "Image": "img/liner4.jpg"
+  },
+  {
+    "Id": 158,
+    "Name": "Cherry Red Lip Liner",
+    "Price": 23,
+    "Category": "LIP LINERS",
+    "Image": "img/liner5.jpg"
+  },
+  {
+    "Id": 159,
+    "Name": "Velvet Brown Lip Liner",
+    "Price": 28,
+    "Category": "LIP LINERS",
+    "Image": "img/liner6.jpg"
+  },
+  {
+    "Id": 160,
+    "Name": "Longwear Pink Lip Liner",
+    "Price": 30,
+    "Category": "LIP LINERS",
+    "Image": "img/liner7.jpg"
+  },
+  {
+    "Id": 161,
+    "Name": "Daily Care Lip Balm",
+    "Price": 18,
+    "Category": "LIP BALMS",
+    "Image": "img/balm.jpg"
+  },
+  {
+    "Id": 162,
+    "Name": "Strawberry Lip Balm",
+    "Price": 20,
+    "Category": "LIP BALMS",
+    "Image": "img/balm1.jpg"
+  },
+  {
+    "Id": 163,
+    "Name": "Vanilla Soft Lip Balm",
+    "Price": 19,
+    "Category": "LIP BALMS",
+    "Image": "img/balm2.jpg"
+  },
+  {
+    "Id": 164,
+    "Name": "Honey Glow Lip Balm",
+    "Price": 22,
+    "Category": "LIP BALMS",
+    "Image": "img/balm3.jpg"
+  },
+  {
+    "Id": 165,
+    "Name": "Rose Petal Lip Balm",
+    "Price": 21,
+    "Category": "LIP BALMS",
+    "Image": "img/balm4.jpg"
+  },
+  {
+    "Id": 166,
+    "Name": "Coconut Moisture Lip Balm",
+    "Price": 23,
+    "Category": "LIP BALMS",
+    "Image": "img/balm5.jpg"
+  },
+  {
+    "Id": 167,
+    "Name": "Peach Butter Lip Balm",
+    "Price": 20,
+    "Category": "LIP BALMS",
+    "Image": "img/balm6.jpg"
+  },
+  {
+    "Id": 168,
+    "Name": "Luxury Repair Lip Balm",
+    "Price": 25,
+    "Category": "LIP BALMS",
+    "Image": "img/balm7.jpg"
+  }
+]
