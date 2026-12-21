@@ -4,9 +4,25 @@ using LumeraBackend.Models;
 using LumeraBackend.Services;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Diagnostics;
+using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Identity;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// Hosting (Render): listen on the port the platform provides
+var hostingPort = Environment.GetEnvironmentVariable("PORT");
+if (!string.IsNullOrWhiteSpace(hostingPort))
+{
+    builder.WebHost.UseUrls($"http://0.0.0.0:{hostingPort}");
+}
+
+// Hosting: trust the platform proxy so HTTPS and real client IPs are seen correctly
+builder.Services.Configure<ForwardedHeadersOptions>(options =>
+{
+    options.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto;
+    options.KnownIPNetworks.Clear();
+    options.KnownProxies.Clear();
+});
 
 var webRootPath = Path.Combine(builder.Environment.ContentRootPath, "wwwroot");
 
@@ -88,6 +104,8 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
+app.UseForwardedHeaders();
+
 app.UseExceptionHandler(errorApp =>
 {
     errorApp.Run(async context =>
@@ -110,6 +128,8 @@ app.UseExceptionHandler(errorApp =>
 
 app.UseCors("LumeraPolicy");
 
+// Serves the storefront (wwwroot/index.html etc.) from the same address as the API
+app.UseDefaultFiles();
 app.UseStaticFiles();
 
 app.UseAuthentication();
